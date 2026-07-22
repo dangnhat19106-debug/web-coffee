@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký - Coffee Sáng</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Coffee Sáng</a>
+        <nav class="main-nav">
+          <a href="index.html">Trang chủ</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#breakfast">Bữa sáng</a>
+          <a href="index.html#offers">Ưu đãi</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section contact-section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2>Đăng ký tài khoản</h2>
+            <p>Đăng ký để đặt hàng nhanh và theo dõi đơn hàng của bạn.</p>
+          </div>
+          <form id="registerFormPage" class="contact-form">
+            <label>
+              Họ tên
+              <input type="text" name="name" placeholder="Nguyễn Văn A" required />
+            </label>
+            <label>
+              Email hoặc số điện thoại
+              <input type="text" name="login" placeholder="email hoặc số điện thoại" required />
+            </label>
+            <label>
+              Mật khẩu
+              <input type="password" name="password" placeholder="Mật khẩu" required />
+            </label>
+            <button type="submit" class="btn btn-primary">Đăng ký</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const registerFormPage = document.getElementById('registerFormPage');
+
+        registerFormPage.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const name = registerFormPage.name.value.trim();
+          const login = registerFormPage.login.value.trim();
+          const password = registerFormPage.password.value;
+
+          if (!name || !login || !password) return;
+
+          localStorage.setItem('registeredAccount', JSON.stringify({
+            name,
+            login,
+            password
+          }));
+
+          alert('Đăng ký thành công! Vui lòng đăng nhập.');
+          window.location.href = 'index.html';
+        });
+      });
+    </script>
+  </body>
+</html>

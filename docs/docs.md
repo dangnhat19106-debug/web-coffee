@@ -21,6 +21,13 @@
   - Tạo các thẻ placeholder cho danh sách món và ảnh.
   - Đảm bảo cấu trúc dễ mở rộng với `styles.css` và `app.js`.
 
+## Ngày 2: Xây dựng giao diện chi tiết
+
+- Hoàn thiện header, banner và phần giới thiệu.
+- Tạo menu cà phê và menu bữa sáng với hình ảnh mẫu.
+- Thêm khu vực giới thiệu quán ngắn gọn.
+- Kiểm tra bố cục responsive trên điện thoại và tablet.
+
 ## Giới thiệu
 
 Đây là tài liệu mô tả tổng quan cho website quán coffee phục vụ cả đồ uống và bữa sáng. Mục tiêu của website là giới thiệu thương hiệu, trưng bày thực đơn, và hỗ trợ khách hàng đặt hàng hoặc liên hệ.

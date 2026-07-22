@@ -15,6 +15,8 @@
           <a href="#breakfast">Bữa sáng</a>
           <a href="#offers">Ưu đãi</a>
           <a href="#contact">Liên hệ</a>
+          <a href="register.html" class="btn btn-outline">Đăng ký</a>
+          <button class="btn btn-outline login-trigger" type="button">Đăng nhập</button>
         </nav>
       </div>
     </header>
@@ -30,7 +32,19 @@
           </p>
           <div class="hero-actions">
             <a href="#menu" class="btn btn-primary">Xem thực đơn</a>
-            <a href="#contact" class="btn btn-secondary">Đặt hàng</a>
+            <a href="#contact" class="btn btn-secondary order-trigger">Đặt hàng</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="container">
+          <div class="intro-card">
+            <h2>Chào mừng đến với quán Coffee Sáng</h2>
+            <p>
+              Quán kết hợp không gian ấm cúng và thực đơn sáng tạo, phục vụ cà phê đặc
+              sắc cùng các món bữa sáng đầy đủ dinh dưỡng. Thưởng thức một buổi sáng trọn vẹn ngay tại nơi đây.
+            </p>
           </div>
         </div>
       </section>
@@ -45,18 +59,22 @@
           </div>
           <div class="card-grid">
             <article class="card">
+              <img src="images/Espresso.avif" alt="Espresso" />
               <h3>Espresso</h3>
               <p>Đậm vị, ngọt hậu và thơm nồng.</p>
             </article>
             <article class="card">
+              <img src="images/Cappuccino.avif" alt="Cappuccino" />
               <h3>Cappuccino</h3>
               <p>Độ bọt mịn, kết hợp cà phê và sữa vừa phải.</p>
             </article>
             <article class="card">
+              <img src="images/Latte.avif" alt="Latte" />
               <h3>Latte</h3>
               <p>Âm ấm, mềm mại và dễ uống.</p>
             </article>
             <article class="card">
+              <img src="images/coldbrew.avif" alt="Cold Brew" />
               <h3>Cold Brew</h3>
               <p>Giữ nguyên vị đắng nhẹ, mát lạnh, sảng khoái.</p>
             </article>
@@ -72,20 +90,55 @@
           </div>
           <div class="card-grid">
             <article class="card">
+              <img src="images/Bánh mì nướng.avif" alt="Bánh mì nướng" />
               <h3>Bánh mì nướng</h3>
               <p>Ngậy bơ, giòn nhẹ, kèm trứng ốp la hoặc salad.</p>
             </article>
             <article class="card">
+              <img src="images/Sandwich.avif" alt="Sandwich" />
               <h3>Sandwich</h3>
               <p>Phủ đầy nguyên liệu tươi ngon, phù hợp mang đi.</p>
             </article>
             <article class="card">
+              <img src="images/Bánh ngọt.avif" alt="Bánh ngọt" />
               <h3>Bánh ngọt</h3>
               <p>Tươi mềm, thơm vị bơ, ngọt nhẹ cho buổi sáng.</p>
             </article>
             <article class="card">
+              <img src="images/Cháo.webp" alt="Cháo thập cẩm" />
               <h3>Cháo thập cẩm</h3>
               <p>Ấm bụng, dễ tiêu và giàu dinh dưỡng.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="details" class="section detail-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Chi tiết món ăn & giá</h2>
+            <p>Tham khảo các món đặc sắc cùng giá tham khảo để chọn lựa dễ dàng.</p>
+          </div>
+          <div class="detail-grid">
+            <article class="detail-card">
+              <h3>Espresso</h3>
+              <p>35.000đ</p>
+              <p>Ly cà phê đậm vị, sánh mịn, phù hợp cho khởi đầu năng lượng.</p>
+            </article>
+            <article class="detail-card">
+              <h3>Cappuccino</h3>
+              <p>49.000đ</p>
+              <p>Pha chế với sữa bọt mịn, cân bằng giữa béo và vị cà phê thơm.</p>
+            </article>
+            <article class="detail-card">
+              <h3>Sandwich</h3>
+              <p>69.000đ</p>
+              <p>Sandwich tươi ngon, kẹp đầy nguyên liệu, tốt cho bữa sáng nhanh.</p>
+            </article>
+            <article class="detail-card">
+              <h3>Bánh mì nướng</h3>
+              <p>59.000đ</p>
+              <p>Bánh mì giòn vàng, ăn kèm bơ và trứng ốp la thơm ngậy.</p>
             </article>
           </div>
         </div>
@@ -109,26 +162,76 @@
               <h3>Combo Năng Lượng</h3>
               <p>Espresso + sandwich chỉ 109.000đ.</p>
             </article>
+            <article class="offer-card">
+              <h3>Combo Thưởng Thức</h3>
+              <p>Latte + bánh ngọt chỉ 115.000đ.</p>
+            </article>
           </div>
         </div>
       </section>
     </main>
 
-    <footer id="contact" class="site-footer">
-      <div class="container footer-inner">
-        <div>
-          <h2>Liên hệ</h2>
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Liên hệ và đặt hàng</h2>
           <p>Địa chỉ: 123 Đường Cà Phê, Quận 1</p>
           <p>Giờ mở cửa: 06:30 - 21:00</p>
           <p>Số điện thoại: 0900 123 456</p>
+          <p>Email: hello@coffeesang.vn</p>
+        </div>
+        <form class="contact-form">
+          <h2>Đặt hàng / Hỏi đáp</h2>
+          <label>
+            Tên của bạn
+            <input type="text" name="name" placeholder="Nguyễn Văn A" required />
+          </label>
+          <label>
+            Số điện thoại
+            <input type="tel" name="phone" placeholder="0900 123 456" required />
+          </label>
+          <label>
+            Ghi chú đơn hàng
+            <textarea name="message" rows="4" placeholder="Ví dụ: 1 latte, 1 sandwich..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Gửi yêu cầu</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h2>Thông tin nhanh</h2>
+          <p>Gọi để đặt trước hoặc đến quán mua tại chỗ.</p>
         </div>
         <div>
-          <h2>Đặt hàng nhanh</h2>
-          <p>Gọi ngay để đặt món hoặc để lại lời nhắn.</p>
+          <h2>Đăng nhập để đặt hàng</h2>
+          <p>Nhấn Đăng nhập khi bạn muốn đặt món và lưu thông tin cá nhân.</p>
         </div>
       </div>
     </footer>
 
+    <div class="modal" id="loginModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+        <button class="modal-close" data-close="true" aria-label="Đóng">×</button>
+        <h2 id="loginTitle">Đăng nhập để đặt hàng</h2>
+        <form id="authForm" class="login-form" data-mode="login">
+          <label>
+            Email hoặc số điện thoại
+            <input type="text" name="login" placeholder="email hoặc số điện thoại" required />
+          </label>
+          <label>
+            Mật khẩu
+            <input type="password" name="password" placeholder="Mật khẩu" required />
+          </label>
+          <button type="submit" class="btn btn-primary">Đăng nhập</button>
+          <p class="modal-note">Bạn cũng có thể đặt hàng nhanh khi đã đăng nhập.</p>
+          <p class="switch-note">Chưa có tài khoản? <a href="register.html" class="modal-link">Đăng ký</a></p>
+        </form>
+      </div>
+    </div>
     <script src="app.js"></script>
   </body>
 </html>
